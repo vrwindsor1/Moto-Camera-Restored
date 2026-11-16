@@ -1,7 +1,7 @@
 # Per-Device Compatibility Table
 
 > **Automatic Sync:** This table is automatically generated and synchronized with the official [LineageOS Wiki](https://github.com/LineageOS/lineage_wiki) repository via GitHub Actions.  
-> **Last Updated:** `2026-11-09 04:59:18 UTC`  
+> **Last Updated:** `2026-11-16 05:10:02 UTC`  
 > **Total Motorola Devices Tracked:** `98` (`62` actively maintained, `0` community / unofficial, `36` discontinued)
 
 ---
@@ -48,7 +48,7 @@ Devices listed here have active LineageOS maintainers and up-to-date trees. Sinc
 | [**edge 30**](reports/dubai.md) | `dubai` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**edge 30 fusion**](reports/tundra.md) | `tundra` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**edge 30 neo**](reports/miami.md) | `miami` | 24.0 | Moto Camera 4 | ❔ Untested |
-| [**edge 30 ultra**](reports/eqs.md) | `eqs` | 23.2 | Moto Camera 4 | ❔ Untested |
+| [**edge 30 ultra**](reports/eqs.md) | `eqs` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**edge 40**](reports/lyriq.md) | `lyriq` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**edge 40 pro**](reports/rtwo.md) | `rtwo` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**edge s**](reports/nio.md) | `nio` | 24.0 | Moto Camera 3 | ❔ Untested |
