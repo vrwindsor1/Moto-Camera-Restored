@@ -1,7 +1,7 @@
 # Per-Device Compatibility Table
 
 > **Automatic Sync:** This table is automatically generated and synchronized with the official [LineageOS Wiki](https://github.com/LineageOS/lineage_wiki) repository via GitHub Actions.  
-> **Last Updated:** `2026-11-16 05:10:02 UTC`  
+> **Last Updated:** `2026-11-23 06:08:50 UTC`  
 > **Total Motorola Devices Tracked:** `98` (`62` actively maintained, `0` community / unofficial, `36` discontinued)
 
 ---
