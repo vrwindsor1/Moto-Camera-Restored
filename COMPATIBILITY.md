@@ -1,8 +1,8 @@
 # Per-Device Compatibility Table
 
 > **Automatic Sync:** This table is automatically generated and synchronized with the official [LineageOS Wiki](https://github.com/LineageOS/lineage_wiki) repository via GitHub Actions.  
-> **Last Updated:** `2026-11-23 06:08:50 UTC`  
-> **Total Motorola Devices Tracked:** `98` (`62` actively maintained, `0` community / unofficial, `36` discontinued)
+> **Last Updated:** `2026-11-30 06:39:55 UTC`  
+> **Total Motorola Devices Tracked:** `99` (`63` actively maintained, `0` community / unofficial, `36` discontinued)
 
 ---
 
@@ -31,7 +31,7 @@ Every tested device outcome is classified into one of the following categories:
 
 ---
 
-## 📱 Actively Maintained Motorola Devices (62)
+## 📱 Actively Maintained Motorola Devices (63)
 
 Devices listed here have active LineageOS maintainers and up-to-date trees. Since downstream custom ROMs (such as **crDroid**, **PixelOS**, **Evolution X**, and **DerpFest**) inherit LineageOS trees and HALs, these devices represent prime targets for **Moto Camera Restored**.
 
@@ -81,6 +81,7 @@ Devices listed here have active LineageOS maintainers and up-to-date trees. Sinc
 | [**moto g7 play**](reports/channel.md) | `channel` | 22.2 | Moto Camera 2 | ❔ Untested |
 | [**moto g7 plus**](reports/lake.md) | `lake` | 22.2 | Moto Camera 2 | ❔ Untested |
 | [**moto g7 power**](reports/ocean.md) | `ocean` | 22.2 | Moto Camera 2 | ❔ Untested |
+| [**moto g71s**](reports/rhodep.md) | `rhodep` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**moto g82 5G**](reports/rhodep.md) | `rhodep` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**moto g84 5G**](reports/bangkk.md) | `bangkk` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**moto g9**](reports/guamp.md) | `guamp` | 24.0 | Moto Camera 3 | ❔ Untested |
