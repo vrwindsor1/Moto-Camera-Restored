@@ -1,8 +1,8 @@
 # Per-Device Compatibility Table
 
 > **Automatic Sync:** This table is automatically generated and synchronized with the official [LineageOS Wiki](https://github.com/LineageOS/lineage_wiki) repository via GitHub Actions.  
-> **Last Updated:** `2026-11-30 06:39:55 UTC`  
-> **Total Motorola Devices Tracked:** `99` (`63` actively maintained, `0` community / unofficial, `36` discontinued)
+> **Last Updated:** `2026-12-07 06:40:20 UTC`  
+> **Total Motorola Devices Tracked:** `101` (`65` actively maintained, `0` community / unofficial, `36` discontinued)
 
 ---
 
@@ -31,7 +31,7 @@ Every tested device outcome is classified into one of the following categories:
 
 ---
 
-## 📱 Actively Maintained Motorola Devices (63)
+## 📱 Actively Maintained Motorola Devices (65)
 
 Devices listed here have active LineageOS maintainers and up-to-date trees. Since downstream custom ROMs (such as **crDroid**, **PixelOS**, **Evolution X**, and **DerpFest**) inherit LineageOS trees and HALs, these devices represent prime targets for **Moto Camera Restored**.
 
@@ -51,6 +51,7 @@ Devices listed here have active LineageOS maintainers and up-to-date trees. Sinc
 | [**edge 30 ultra**](reports/eqs.md) | `eqs` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**edge 40**](reports/lyriq.md) | `lyriq` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**edge 40 pro**](reports/rtwo.md) | `rtwo` | 24.0 | Moto Camera 4 | ❔ Untested |
+| [**edge 70**](reports/roadstr.md) | `roadstr` | 24.0 | Moto Camera 5 | ❔ Untested |
 | [**edge s**](reports/nio.md) | `nio` | 24.0 | Moto Camera 3 | ❔ Untested |
 | [**Edge S30**](reports/xpeng.md) | `xpeng` | 24.0 | Moto Camera 3 | ❔ Untested |
 | [**edge+ (2023)**](reports/rtwo.md) | `rtwo` | 24.0 | Moto Camera 4 | ❔ Untested |
@@ -92,6 +93,7 @@ Devices listed here have active LineageOS maintainers and up-to-date trees. Sinc
 | [**moto S30 Pro**](reports/tundra.md) | `tundra` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**moto x4**](reports/payton.md) | `payton` | 22.2 | Moto Camera 2 | ❔ Untested |
 | [**moto X40**](reports/rtwo.md) | `rtwo` | 24.0 | Moto Camera 4 | ❔ Untested |
+| [**moto x70 air**](reports/roadstr.md) | `roadstr` | 24.0 | Moto Camera 5 | ❔ Untested |
 | [**moto z (2018)**](reports/nash.md) | `nash` | 22.2 | Moto Camera 2 | ❔ Untested |
 | [**moto z2 force**](reports/nash.md) | `nash` | 22.2 | Moto Camera 2 | ❔ Untested |
 | [**moto z3**](reports/messi.md) | `messi` | 22.2 | Moto Camera 2 | ❔ Untested |
