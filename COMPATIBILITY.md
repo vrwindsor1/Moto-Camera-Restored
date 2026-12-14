@@ -1,8 +1,8 @@
 # Per-Device Compatibility Table
 
 > **Automatic Sync:** This table is automatically generated and synchronized with the official [LineageOS Wiki](https://github.com/LineageOS/lineage_wiki) repository via GitHub Actions.  
-> **Last Updated:** `2026-12-07 06:40:20 UTC`  
-> **Total Motorola Devices Tracked:** `101` (`65` actively maintained, `0` community / unofficial, `36` discontinued)
+> **Last Updated:** `2026-12-14 12:49:59 UTC`  
+> **Total Motorola Devices Tracked:** `102` (`66` actively maintained, `0` community / unofficial, `36` discontinued)
 
 ---
 
@@ -31,7 +31,7 @@ Every tested device outcome is classified into one of the following categories:
 
 ---
 
-## 📱 Actively Maintained Motorola Devices (65)
+## 📱 Actively Maintained Motorola Devices (66)
 
 Devices listed here have active LineageOS maintainers and up-to-date trees. Since downstream custom ROMs (such as **crDroid**, **PixelOS**, **Evolution X**, and **DerpFest**) inherit LineageOS trees and HALs, these devices represent prime targets for **Moto Camera Restored**.
 
@@ -52,6 +52,7 @@ Devices listed here have active LineageOS maintainers and up-to-date trees. Sinc
 | [**edge 40**](reports/lyriq.md) | `lyriq` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**edge 40 pro**](reports/rtwo.md) | `rtwo` | 24.0 | Moto Camera 4 | ❔ Untested |
 | [**edge 70**](reports/roadstr.md) | `roadstr` | 24.0 | Moto Camera 5 | ❔ Untested |
+| [**edge 70 (India)**](reports/roadstr.md) | `roadstr` | 24.0 | Moto Camera 5 | ❔ Untested |
 | [**edge s**](reports/nio.md) | `nio` | 24.0 | Moto Camera 3 | ❔ Untested |
 | [**Edge S30**](reports/xpeng.md) | `xpeng` | 24.0 | Moto Camera 3 | ❔ Untested |
 | [**edge+ (2023)**](reports/rtwo.md) | `rtwo` | 24.0 | Moto Camera 4 | ❔ Untested |
